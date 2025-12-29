@@ -14,7 +14,7 @@ const isProduction = window.location.hostname !== 'localhost' && window.location
 
 // URL do backend
 const BACKEND_URL = isProduction 
-  ? 'https://five5system-backend.onrender.com'
+  ? 'https://reporttoday-backend.onrender.com'
   : 'http://localhost:3005';
 
 const CONFIG = {
